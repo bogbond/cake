@@ -9,22 +9,24 @@
    <!-- Meta Description -->
    <meta name="description" content="Discover It's a Cheeky Cake in Worcester, your go-to bakery for bespoke cakes, cupcakes, and desserts. Handcrafted with love, our custom-made treats are perfect for weddings, birthdays, and special occasions. Contact us today for personalized creations that delight.">
 
+   <link rel="canonical" href="https://itsacheekycake.co.uk/">
+
    <!-- Meta Keywords -->
    <meta name="keywords" content="Custom-made cakes Worcester, Handcrafted desserts, Personalized cupcakes, Unique celebration cakes, High-quality ingredients cakes, Certified baker cakes, Worcester bakery delivery, Special occasion cakes Worcester, Worcester cakes, bespoke cakes, custom cakes, wedding cakes, birthday cakes, desserts, cupcakes, handmade cakes, cakes West Midlands, cakes Birmingham, cakes Worcestershire">
 
    <!-- Open Graph Meta Tags for Social Media -->
    <meta property="og:title" content="It's a Cheeky Cake - Bespoke Cakes and Desserts in Worcester">
    <meta property="og:description" content="Welcome to It's a Cheeky Cake, your friendly neighbourhood baker in Worcester! Indulge in handcrafted cakes, cupcakes, and desserts made with love and creativity. Perfect for any occasion.">
-   <meta property="og:image" content="https://www.itsacheekycake.co.uk/assets/img/about.jpg">
-   <meta property="og:url" content="https://www.itsacheekycake.co.uk">
+   <meta property="og:image" content="https://itsacheekycake.co.uk/assets/img/about.jpg">
+   <meta property="og:url" content="https://itsacheekycake.co.uk/">
    <meta property="og:type" content="website">
 
    <!-- Twitter Card Meta Tags -->
    <meta name="twitter:card" content="summary_large_image">
    <meta name="twitter:title" content="It's a Cheeky Cake - Bespoke Cakes and Desserts in Worcester">
    <meta name="twitter:description" content="Welcome to It's a Cheeky Cake, your friendly neighbourhood baker in Worcester! Indulge in handcrafted cakes, cupcakes, and desserts made with love and creativity. Perfect for any occasion.">
-   <meta name="twitter:image" content="https://www.itsacheekycake.co.uk/assets/img/about.jpg">
-   <meta name="twitter:url" content="https://www.itsacheekycake.co.uk">
+   <meta name="twitter:image" content="https://itsacheekycake.co.uk/assets/img/about.jpg">
+   <meta name="twitter:url" content="https://itsacheekycake.co.uk/">
   <!-- <meta content="" name="description">
   <meta content="" name="keywords"> -->
 
@@ -36,18 +38,51 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
+      "@type": "Bakery",
+      "@id": "https://itsacheekycake.co.uk/#bakery",
       "name": "It’s a Cheeky Cake",
-      "url": "https://www.itsacheekycake.co.uk",
-      "logo": "https://www.itsacheekycake.co.uk/assets/img/cake_icon.png"
+      "description": "Bespoke celebration cakes, cupcakes and desserts handmade in Worcester.",
+      "url": "https://itsacheekycake.co.uk/",
+      "logo": "https://itsacheekycake.co.uk/assets/img/cake_icon.png",
+      "image": "https://itsacheekycake.co.uk/assets/img/about.jpg",
+      "telephone": "+447340999518",
+      "email": "itsacheekycake@gmail.com",
+      "priceRange": "££",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "30 Colesborne Close",
+        "addressLocality": "Worcester",
+        "postalCode": "WR4 9XF",
+        "addressCountry": "GB"
+      },
+      "areaServed": ["Worcester", "Worcestershire"],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "07:00",
+          "closes": "21:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/itsacheekycake/",
+        "https://www.facebook.com/profile.php?id=100092011905230",
+        "https://www.tiktok.com/@itsacheekycake"
+      ]
     }
-    </script>
+  </script>
     
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <!-- <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet"> -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link href="https://fonts.googleapis.com/css2?family=Simonetta:ital,wght@0,400;0,900;1,400;1,900&display=swap" rel="stylesheet">
   <!-- Vendor CSS Files -->
@@ -57,13 +92,10 @@
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 
-  <!-- Подключение Bootstrap Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.7.2/font/bootstrap-icons.min.css">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css?v=20261204b" rel="stylesheet">
+  <link href="assets/css/main.css?v=20261204c" rel="stylesheet">
   <style>
     .loading {
         display: none;
@@ -87,7 +119,7 @@
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
         <!-- Uncomment the line below if you also wish to use an image logo -->
         <!-- <img src="assets/img/cake_icon.png" alt=""> -->
-        <h1 class="sitename">It’s a Cheeky Cake</h1>
+        <div class="sitename">It’s a Cheeky Cake</div>
         <span>.</span>
       </a>
 
@@ -129,7 +161,7 @@
             <picture>
               <source srcset="assets/img/cake_main_new.avif" type="image/avif">
               <source srcset="assets/img/cake_main.png" type="image/png">
-              <img src="assets/img/cake_main.png" class="img-fluid animated" alt="">
+              <img src="assets/img/cake_main.png" class="img-fluid animated" alt="Celebration cake by It’s a Cheeky Cake, Worcester">
             </picture>
           </div>
         </div>
@@ -193,7 +225,7 @@
                   <picture>
                     <source srcset="assets/img/menu/bc_menu/bc1.avif" type="image/avif">
                     <source srcset="assets/img/menu/bc_menu/bc1.png" type="image/png">
-                    <img src="assets/img/menu/bc_menu/bc1.png" class="menu-img img-fluid" alt="Mother’s Delight Cake">
+                    <img src="assets/img/menu/bc_menu/bc1.png" class="menu-img img-fluid" alt="Mother’s Delight Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Mother’s Delight Cake</h4>
@@ -210,7 +242,7 @@
                   <picture>
                     <source srcset="assets/img/menu/bc_menu/bc2.avif" type="image/avif">
                     <source srcset="assets/img/menu/bc_menu/bc2.png" type="image/png">
-                    <img src="assets/img/menu/bc_menu/bc2.png" class="menu-img img-fluid" alt="Lambeth Style Cake">
+                    <img src="assets/img/menu/bc_menu/bc2.png" class="menu-img img-fluid" alt="Lambeth Style Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Lambeth Style Cake</h4>
@@ -227,7 +259,7 @@
                   <picture>
                     <source srcset="assets/img/menu/bc_menu/bc3.avif" type="image/avif">
                     <source srcset="assets/img/menu/bc_menu/bc3.png" type="image/png">
-                    <img src="assets/img/menu/bc_menu/bc3.png" class="menu-img img-fluid" alt="Children’s Fantasy Cake">
+                    <img src="assets/img/menu/bc_menu/bc3.png" class="menu-img img-fluid" alt="Children’s Fantasy Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Children’s Fantasy Cake</h4>
@@ -244,7 +276,7 @@
                   <picture>
                     <source srcset="assets/img/menu/bc_menu/bc4.avif" type="image/avif">
                     <source srcset="assets/img/menu/bc_menu/bc4.png" type="image/png">
-                    <img src="assets/img/menu/bc_menu/bc4.png" class="menu-img img-fluid" alt="3D Masterpiece Cake">
+                    <img src="assets/img/menu/bc_menu/bc4.png" class="menu-img img-fluid" alt="3D Masterpiece Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>3D Masterpiece Cake</h4>
@@ -261,7 +293,7 @@
                   <picture>
                     <source srcset="assets/img/menu/bc_menu/bc5.avif" type="image/avif">
                     <source srcset="assets/img/menu/bc_menu/bc5.png" type="image/png">
-                    <img src="assets/img/menu/bc_menu/bc5.png" class="menu-img img-fluid" alt="Chocolate Floral Elegance Cake">
+                    <img src="assets/img/menu/bc_menu/bc5.png" class="menu-img img-fluid" alt="Chocolate Floral Elegance Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>High Times Cake</h4>
@@ -278,7 +310,7 @@
                   <picture>
                     <source srcset="assets/img/menu/bc_menu/bc6.avif" type="image/avif">
                     <source srcset="assets/img/menu/bc_menu/bc6.png" type="image/png">
-                    <img src="assets/img/menu/bc_menu/bc6.png" class="menu-img img-fluid" alt="Birth 50 Cake">
+                    <img src="assets/img/menu/bc_menu/bc6.png" class="menu-img img-fluid" alt="Birth 50 Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Chocolate Floral Elegance</h4>
@@ -308,7 +340,7 @@
                   <picture>
                     <source srcset="assets/img/menu/wc_menu/wc1.avif" type="image/avif">
                     <source srcset="assets/img/menu/wc_menu/wc1.png" type="image/png">
-                    <img src="assets/img/menu/wc_menu/wc1.png" class="menu-img img-fluid" alt="Floral Delight Two-Tier Cake">
+                    <img src="assets/img/menu/wc_menu/wc1.png" class="menu-img img-fluid" alt="Floral Delight Two-Tier Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Floral Delight Two-Tier Cake</h4>
@@ -325,7 +357,7 @@
                   <picture>
                     <source srcset="assets/img/menu/wc_menu/wc2.avif" type="image/avif">
                     <source srcset="assets/img/menu/wc_menu/wc2.png" type="image/png">
-                    <img src="assets/img/menu/wc_menu/wc2.png" class="menu-img img-fluid" alt="Personalized Ganache Masterpiece">
+                    <img src="assets/img/menu/wc_menu/wc2.png" class="menu-img img-fluid" alt="Personalized Ganache Masterpiece" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Personalized Ganache Masterpiece</h4>
@@ -342,7 +374,7 @@
                   <picture>
                     <source srcset="assets/img/menu/wc_menu/wc3.avif" type="image/avif">
                     <source srcset="assets/img/menu/wc_menu/wc3.png" type="image/png">
-                    <img src="assets/img/menu/wc_menu/wc3.png" class="menu-img img-fluid" alt="Luxe Velvet Single-Tier Cake">
+                    <img src="assets/img/menu/wc_menu/wc3.png" class="menu-img img-fluid" alt="Luxe Velvet Single-Tier Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Luxe Velvet Single-Tier Cake</h4>
@@ -359,7 +391,7 @@
                   <picture>
                     <source srcset="assets/img/menu/wc_menu/wc4.avif" type="image/avif">
                     <source srcset="assets/img/menu/wc_menu/wc4.png" type="image/png">
-                    <img src="assets/img/menu/wc_menu/wc4.png" class="menu-img img-fluid" alt="Cream Cheese Bliss Single-Tier Cake">
+                    <img src="assets/img/menu/wc_menu/wc4.png" class="menu-img img-fluid" alt="Cream Cheese Bliss Single-Tier Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Cream Cheese Bliss Single-Tier Cake</h4>
@@ -376,7 +408,7 @@
                   <picture>
                     <source srcset="assets/img/menu/wc_menu/wc5.avif" type="image/avif">
                     <source srcset="assets/img/menu/wc_menu/wc5.png" type="image/png">
-                    <img src="assets/img/menu/wc_menu/wc5.png" class="menu-img img-fluid" alt="Woodland Whimsy Cake">
+                    <img src="assets/img/menu/wc_menu/wc5.png" class="menu-img img-fluid" alt="Woodland Whimsy Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Woodland Whimsy Cake</h4>
@@ -393,7 +425,7 @@
                   <picture>
                     <source srcset="assets/img/menu/wc_menu/wc6.avif" type="image/avif">
                     <source srcset="assets/img/menu/wc_menu/wc6.png" type="image/png">
-                    <img src="assets/img/menu/wc_menu/wc6.png" class="menu-img img-fluid" alt="Modern Square Delight Cake">
+                    <img src="assets/img/menu/wc_menu/wc6.png" class="menu-img img-fluid" alt="Modern Square Delight Cake" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Modern Square Delight Cake</h4>
@@ -423,7 +455,7 @@
                   <picture>
                     <source srcset="assets/img/menu/cc_menu/cc1.avif" type="image/avif">
                     <source srcset="assets/img/menu/cc_menu/cc1.png" type="image/png">
-                    <img src="assets/img/menu/cc_menu/cc1.png" class="menu-img img-fluid" alt="Decorated Dozen Cupcakes">
+                    <img src="assets/img/menu/cc_menu/cc1.png" class="menu-img img-fluid" alt="Decorated Dozen Cupcakes" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Decorated Dozen Cupcakes</h4>
@@ -440,7 +472,7 @@
                   <picture>
                     <source srcset="assets/img/menu/cc_menu/cc2.avif" type="image/avif">
                     <source srcset="assets/img/menu/cc_menu/cc2.png" type="image/png">
-                    <img src="assets/img/menu/cc_menu/cc2.png" class="menu-img img-fluid" alt="Luxury Floral Cupcakes with filling">
+                    <img src="assets/img/menu/cc_menu/cc2.png" class="menu-img img-fluid" alt="Luxury Floral Cupcakes with filling" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Luxury Floral Cupcakes with filling</h4>
@@ -457,7 +489,7 @@
                   <picture>
                     <source srcset="assets/img/menu/cc_menu/cc3.avif" type="image/avif">
                     <source srcset="assets/img/menu/cc_menu/cc3.png" type="image/png">
-                    <img src="assets/img/menu/cc_menu/cc3.png" class="menu-img img-fluid" alt="Buttercream Tulip Cupcakes">
+                    <img src="assets/img/menu/cc_menu/cc3.png" class="menu-img img-fluid" alt="Buttercream Tulip Cupcakes" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Buttercream Tulip Cupcakes</h4>
@@ -474,7 +506,7 @@
                   <picture>
                     <source srcset="assets/img/menu/cc_menu/cc4.avif" type="image/avif">
                     <source srcset="assets/img/menu/cc_menu/cc4.png" type="image/png">
-                    <img src="assets/img/menu/cc_menu/cc4.png" class="menu-img img-fluid" alt="Cream Cheese Cupcakes">
+                    <img src="assets/img/menu/cc_menu/cc4.png" class="menu-img img-fluid" alt="Cream Cheese Cupcakes" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Cream Cheese Cupcakes</h4>
@@ -491,7 +523,7 @@
                   <picture>
                     <source srcset="assets/img/menu/cc_menu/cc5.avif" type="image/avif">
                     <source srcset="assets/img/menu/cc_menu/cc5.png" type="image/png">
-                    <img src="assets/img/menu/cc_menu/cc5.png" class="menu-img img-fluid" alt="6 Cupcakes with chocolate flowers">
+                    <img src="assets/img/menu/cc_menu/cc5.png" class="menu-img img-fluid" alt="6 Cupcakes with chocolate flowers" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>6 Cupcakes with chocolate flowers</h4>
@@ -508,7 +540,7 @@
                   <picture>
                     <source srcset="assets/img/menu/cc_menu/cc6.avif" type="image/avif">
                     <source srcset="assets/img/menu/cc_menu/cc6.png" type="image/png">
-                    <img src="assets/img/menu/cc_menu/cc6.png" class="menu-img img-fluid" alt="Buttercream Delight Six Cupcakes">
+                    <img src="assets/img/menu/cc_menu/cc6.png" class="menu-img img-fluid" alt="Buttercream Delight Six Cupcakes" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Buttercream Delight Six Cupcakes</h4>
@@ -538,7 +570,7 @@
                   <picture>
                     <source srcset="assets/img/menu/ds_menu/ds1.avif" type="image/avif">
                     <source srcset="assets/img/menu/ds_menu/ds1.png" type="image/png">
-                    <img src="assets/img/menu/ds_menu/ds1.png" class="menu-img img-fluid" alt="Nutty Chocolate Ukrainian Treats">
+                    <img src="assets/img/menu/ds_menu/ds1.png" class="menu-img img-fluid" alt="Nutty Chocolate Ukrainian Treats" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Nutty Chocolate Ukrainian Treats</h4>
@@ -555,7 +587,7 @@
                   <picture>
                     <source srcset="assets/img/menu/ds_menu/ds2.avif" type="image/avif">
                     <source srcset="assets/img/menu/ds_menu/ds2.png" type="image/png">
-                    <img src="assets/img/menu/ds_menu/ds2.png" class="menu-img img-fluid" alt="Berry Cloud Meringue Rolls">
+                    <img src="assets/img/menu/ds_menu/ds2.png" class="menu-img img-fluid" alt="Berry Cloud Meringue Rolls" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Berry Cloud Meringue Rolls</h4>
@@ -572,7 +604,7 @@
                   <picture>
                     <source srcset="assets/img/menu/ds_menu/ds3.avif" type="image/avif">
                     <source srcset="assets/img/menu/ds_menu/ds3.png" type="image/png">
-                    <img src="assets/img/menu/ds_menu/ds3.png" class="menu-img img-fluid" alt="Almond-Vanilla Dessert">
+                    <img src="assets/img/menu/ds_menu/ds3.png" class="menu-img img-fluid" alt="Almond-Vanilla Dessert" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Almond-Vanilla Dessert</h4>
@@ -589,7 +621,7 @@
                   <picture>
                     <source srcset="assets/img/menu/ds_menu/ds4.avif" type="image/avif">
                     <source srcset="assets/img/menu/ds_menu/ds4.png" type="image/png">
-                    <img src="assets/img/menu/ds_menu/ds4.png" class="menu-img img-fluid" alt="Four Cakes to Go">
+                    <img src="assets/img/menu/ds_menu/ds4.png" class="menu-img img-fluid" alt="Four Cakes to Go" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Four Cakes to Go</h4>
@@ -606,7 +638,7 @@
                   <picture>
                     <source srcset="assets/img/menu/ds_menu/ds5.avif" type="image/avif">
                     <source srcset="assets/img/menu/ds_menu/ds5.png" type="image/png">
-                    <img src="assets/img/menu/ds_menu/ds5.png" class="menu-img img-fluid" alt="Edible Chocolate Flowers">
+                    <img src="assets/img/menu/ds_menu/ds5.png" class="menu-img img-fluid" alt="Edible Chocolate Flowers" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Edible Chocolate Flowers</h4>
@@ -623,7 +655,7 @@
                   <picture>
                     <source srcset="assets/img/menu/ds_menu/ds6.avif" type="image/avif">
                     <source srcset="assets/img/menu/ds_menu/ds6.png" type="image/png">
-                    <img src="assets/img/menu/ds_menu/ds6.png" class="menu-img img-fluid" alt="Cakes to Go with Inscription">
+                    <img src="assets/img/menu/ds_menu/ds6.png" class="menu-img img-fluid" alt="Cakes to Go with Inscription" loading="lazy" decoding="async">
                   </picture>
                 </a>
                 <h4>Cakes to Go with Inscription</h4>
@@ -661,7 +693,7 @@
                 <picture>
                     <source srcset="assets/img/about.avif" type="image/avif">
                     <source srcset="assets/img/about.jpg" type="image/jpeg">
-                    <img src="assets/img/about.jpg" class="img-fluid mb-4" alt="">
+                    <img src="assets/img/about.jpg" class="img-fluid mb-4" alt="The baker behind It’s a Cheeky Cake with a slice of Black Forest cake" loading="lazy" decoding="async">
                 </picture>
                 <a href="https://www.instagram.com/itsacheekycake/">
                     <div class="book-a-table">
@@ -693,7 +725,7 @@
                       <picture>
                           <source srcset="assets/img/about2.avif" type="image/avif">
                           <source srcset="assets/img/about2.jpg" type="image/jpeg">
-                          <img src="assets/img/about2.jpg" class="img-fluid" alt="">
+                          <img src="assets/img/about2.jpg" class="img-fluid" alt="Box of six cupcakes with buttercream roses" loading="lazy" decoding="async">
                       </picture>
                       <!-- <a href="https://www.youtube.com/watch?v=C7i_km8sLyA" class="glightbox pulsating-play-btn"></a> -->
                       <a href="assets/vids/1.MP4" class="glightbox pulsating-play-btn"></a>
@@ -916,7 +948,7 @@
           <picture>
             <source srcset="assets/img/stats-bg.avif" type="image/avif">
             <source srcset="assets/img/stats-bg.png" type="image/png">
-            <img src="assets/img/stats-bg.png" alt="" data-aos="fade-in" class="img-fluid">
+            <img src="assets/img/stats-bg.png" alt="" data-aos="fade-in" class="img-fluid" loading="lazy" decoding="async">
           </picture>
     
           <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
@@ -1286,117 +1318,117 @@
             <!-- <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/photo(1).jpg"><img src="assets/img/gallery/photo(1)_s.jpg" class="img-fluid" alt=""></a></div> -->
             <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(1).jpg">
-                  <img src="assets/img/gallery/ph(1).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(1).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 1">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(2).jpg">
-                  <img src="assets/img/gallery/ph(2).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(2).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 2">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(3).jpg">
-                  <img src="assets/img/gallery/ph(3).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(3).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 3">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(4).jpg">
-                  <img src="assets/img/gallery/ph(4).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(4).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 4">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(5).jpg">
-                  <img src="assets/img/gallery/ph(5).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(5).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 5">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(6).jpg">
-                  <img src="assets/img/gallery/ph(6).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(6).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 6">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(7).jpg">
-                  <img src="assets/img/gallery/ph(7).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(7).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 7">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(8).jpg">
-                  <img src="assets/img/gallery/ph(8).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(8).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 8">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(9).jpg">
-                  <img src="assets/img/gallery/ph(9).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(9).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 9">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(10).jpg">
-                  <img src="assets/img/gallery/ph(10).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(10).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 10">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(11).jpg">
-                  <img src="assets/img/gallery/ph(11).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(11).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 11">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(12).jpg">
-                  <img src="assets/img/gallery/ph(12).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(12).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 12">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(13).jpg">
-                  <img src="assets/img/gallery/ph(13).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(13).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 13">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(14).jpg">
-                  <img src="assets/img/gallery/ph(14).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(14).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 14">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(15).jpg">
-                  <img src="assets/img/gallery/ph(15).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(15).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 15">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(16).jpg">
-                  <img src="assets/img/gallery/ph(16).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(16).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 16">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(17).jpg">
-                  <img src="assets/img/gallery/ph(17).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(17).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 17">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(18).jpg">
-                  <img src="assets/img/gallery/ph(18).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(18).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 18">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(19).jpg">
-                  <img src="assets/img/gallery/ph(19).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(19).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 19">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(20).jpg">
-                  <img src="assets/img/gallery/ph(20).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(20).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 20">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(21).jpg">
-                  <img src="assets/img/gallery/ph(21).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(21).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 21">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(22).jpg">
-                  <img src="assets/img/gallery/ph(22).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(22).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 22">
               </a>
           </div>
           <div class="swiper-slide">
               <a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/ph(23).jpg">
-                  <img src="assets/img/gallery/ph(23).webp" class="img-fluid" alt="">
+                  <img src="assets/img/gallery/ph(23).webp" class="img-fluid" alt="Cake by It’s a Cheeky Cake, gallery photo 23">
               </a>
           </div>
           
@@ -1553,7 +1585,7 @@
             <!-- <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a> -->
             <a href="https://www.facebook.com/profile.php?id=100092011905230" class="facebook"><i class="bi bi-facebook"></i></a>
             <a href="https://www.instagram.com/itsacheekycake/" class="instagram"><i class="bi bi-instagram"></i></a>
-            <a href="https://www.tiktok.com/@itsacheekycake" class="tiktok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.tiktok.com/@itsacheekycake" class="tiktok"><i class="bi bi-tiktok"></i></a>
           </div>
         </div>
         
@@ -1562,8 +1594,8 @@
     </div>
 
     <div class="container copyright text-center mt-4">
-      <a href="assets\pages\Terms_and_Conditions.html"><p>Terms & Conditions</p></a>
-      <a href="assets\pages\Privacy_Policy.html"><p>Privacy Policy</p></a>
+      <a href="assets/pages/Terms_and_Conditions.html"><p>Terms & Conditions</p></a>
+      <a href="assets/pages/Privacy_Policy.html"><p>Privacy Policy</p></a>
       <br>
       <p>© <span>Copyright</span> <strong class="px-1 sitename">CheekyCake</strong> <span>All Rights Reserved</span></p>
       <div class="credits">

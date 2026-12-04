@@ -264,7 +264,9 @@ h6 {
   margin-right: 8px;
 }
 
-.header .logo h1 {
+.header .logo h1,
+.header .logo .sitename {
+  line-height: 1.2;
   font-size: 30px;
   margin: 0;
   font-weight: 700;
