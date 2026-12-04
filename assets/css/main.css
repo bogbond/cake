@@ -1529,6 +1529,43 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 70%);
 }
 
+/* File upload field: same look as the other order form fields */
+.book-a-table .my-email-form input[type=file] {
+  font-size: 14px;
+  padding: 10px 15px;
+  box-shadow: none;
+  border-radius: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  background-color: color-mix(in srgb, var(--background-color), transparent 20%);
+  border-color: color-mix(in srgb, var(--default-color), transparent 80%);
+  cursor: pointer;
+}
+
+.book-a-table .my-email-form input[type=file]:focus {
+  border-color: var(--accent-color);
+}
+
+.book-a-table .my-email-form input[type=file].is-invalid {
+  border-color: #df1529;
+  background-image: none;
+}
+
+.book-a-table .my-email-form input[type=file]::file-selector-button {
+  margin: -10px 15px -10px -15px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 0;
+  color: var(--contrast-color);
+  background-color: var(--accent-color);
+  font-size: 14px;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.book-a-table .my-email-form input[type=file]:hover:not(:disabled)::file-selector-button {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 20%);
+}
+
 .book-a-table .my-email-form button[type=submit] {
   color: var(--contrast-color);
   background: var(--accent-color);
