@@ -181,6 +181,47 @@
     // The form's own action stays the normal endpoint as a no-JS fallback.
     const ajaxUrl = form.action.replace('://formsubmit.co/', '://formsubmit.co/ajax/');
 
+    // Optional single file attachment (order form only).
+    // FormSubmit drops files sent through its AJAX endpoint, so a form with a
+    // file is sent as a normal multipart POST; FormSubmit then redirects back
+    // to the "_next" URL and the success message is shown on page load.
+    const fileInput = form.querySelector('input[type="file"]');
+    const fileError = form.querySelector('.file-error');
+    const nextInput = form.querySelector('input[name="_next"]');
+    const section = form.closest('section');
+
+    if (nextInput && /^https?:$/.test(location.protocol)) {
+      nextInput.value = location.origin + location.pathname + '?sent=' + formId + (section ? '#' + section.id : '');
+    }
+
+    function validateFile() {
+      if (!fileInput) return true;
+      let message = '';
+      const file = fileInput.files[0];
+      if (fileInput.files.length > 1) {
+        message = 'Please attach only one file.';
+      } else if (file) {
+        const maxMb = Number(fileInput.dataset.maxMb) || 8;
+        const allowed = ['jpg', 'jpeg', 'png', 'webp', 'heic', 'heif', 'pdf'];
+        const ext = (file.name.split('.').pop() || '').toLowerCase();
+        if (!allowed.includes(ext)) {
+          message = 'This file type is not supported. Please attach a JPG, PNG, WEBP, HEIC or PDF file.';
+        } else if (file.size > maxMb * 1024 * 1024) {
+          message = 'This file is ' + (file.size / 1024 / 1024).toFixed(1) + ' MB. The maximum size is ' + maxMb + ' MB.';
+        } else if (file.size === 0) {
+          message = 'This file is empty. Please choose another file.';
+        }
+      }
+      if (fileError) {
+        fileError.textContent = message;
+        fileError.style.display = message ? 'block' : 'none';
+      }
+      fileInput.classList.toggle('is-invalid', !!message);
+      return !message;
+    }
+
+    if (fileInput) fileInput.addEventListener('change', validateFile);
+
     form.addEventListener('submit', function(event) {
       // Always stop the browser's own submit: otherwise it navigates away,
       // aborts the fetch below and the error message is shown by mistake.
@@ -191,10 +232,20 @@
         return;
       }
 
+      if (!validateFile()) {
+        fileInput.focus();
+        return;
+      }
+
       loading.style.display = 'block';
       errorMessage.style.display = 'none';
       sentMessage.style.display = 'none';
       if (submitButton) submitButton.disabled = true;
+
+      if (fileInput && fileInput.files.length) {
+        form.submit(); // normal POST, keeps the attachment
+        return;
+      }
 
       fetch(ajaxUrl, {
         method: 'POST',
@@ -219,6 +270,22 @@
         if (submitButton) submitButton.disabled = false;
       });
     });
+
+    // Back button after a normal POST may restore the page from cache.
+    window.addEventListener('pageshow', function() {
+      loading.style.display = 'none';
+      if (submitButton) submitButton.disabled = false;
+    });
+
+    // Returned from FormSubmit after a normal POST: show the success message.
+    const params = new URLSearchParams(location.search);
+    if (params.get('sent') === formId) {
+      sentMessage.style.display = 'block';
+      params.delete('sent');
+      const query = params.toString();
+      history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+      setTimeout(() => sentMessage.scrollIntoView({ behavior: 'smooth', block: 'center' }), 300);
+    }
   }
 
   // Инициализация обработки форм

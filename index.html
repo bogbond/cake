@@ -732,8 +732,9 @@
             </div>
 
             <div class="col-lg-8 d-flex align-items-center reservation-form-bg" data-aos="fade-up" data-aos-delay="200">
-              <form id="cakeOrderForm" class="my-email-form" action="https://formsubmit.co/da84a97935c8d2f30ef1e5b93d9a9234" method="POST">
+              <form id="cakeOrderForm" class="my-email-form" action="https://formsubmit.co/da84a97935c8d2f30ef1e5b93d9a9234" method="POST" enctype="multipart/form-data">
                 <input type="hidden" name="_subject" value="New Cake Order Request">
+                <input type="hidden" name="_next" value="https://itsacheekycake.co.uk/?sent=cakeOrderForm#book-a-table">
                 <input type="hidden" name="_honey" value="">
                 <input type="hidden" name="_captcha" value="false">
                 <div class="row gy-4">
@@ -819,6 +820,13 @@
                 <div class="form-group mt-3">
                   <label for="message" class="form-label">Your message</label>
                   <textarea class="form-control" name="message" rows="5" placeholder="Here you can specify all the necessary details and special requests."></textarea>
+                </div>
+
+                <div class="form-group mt-3">
+                  <label for="attachment" class="form-label">Inspiration photo or file <span class="form-optional">(optional)</span></label>
+                  <input type="file" class="form-control" name="attachment" id="attachment" data-max-mb="8" accept=".jpg,.jpeg,.png,.webp,.heic,.heif,.pdf,image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf">
+                  <div class="form-hint">One file: JPG, PNG, WEBP, HEIC or PDF, up to 8 MB.</div>
+                  <div class="file-error" role="alert"></div>
                 </div>
             
                 <div class="form-group mt-3">

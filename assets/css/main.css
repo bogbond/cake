@@ -185,6 +185,25 @@ h6 {
   font-weight: 600;
 }
 
+.my-email-form .form-optional {
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.my-email-form .form-hint {
+  font-size: 14px;
+  opacity: 0.75;
+  margin-top: 6px;
+}
+
+.my-email-form .file-error {
+  display: none;
+  color: #df1529;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
 .my-email-form .sent-message {
   display: none;
   color: #F9F6EC;
