@@ -171,34 +171,53 @@
     const termsCheckbox = document.getElementById(termsId);
     const submitButton = document.getElementById(buttonId);
 
-    // Обработчик отправки формы
-    form.addEventListener('submit', function(event) {
-      if (!termsCheckbox.checked) {
-        event.preventDefault(); // Останавливаем отправку формы
-        alert("Please accept the terms and conditions to proceed.");
-      } else {
-        document.querySelector(`#${formId} .loading`).style.display = 'block';
-        document.querySelector(`#${formId} .error-message`).style.display = 'none';
-        document.querySelector(`#${formId} .sent-message`).style.display = 'none';
+    if (!form || !termsCheckbox) return;
 
-        // Перехватываем отправку формы и используем fetch API для обработки
-        fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-        })
-        .then(response => response.text())
-        .then(result => {
-          // Отображаем сообщение об успешной отправке
-          document.querySelector(`#${formId} .loading`).style.display = 'none';
-          document.querySelector(`#${formId} .sent-message`).style.display = 'block';
-          form.reset(); // Очищаем форму
-        })
-        .catch(error => {
-          console.error('Error:', error);
-          document.querySelector(`#${formId} .loading`).style.display = 'none';
-          document.querySelector(`#${formId} .error-message`).style.display = 'block';
-        });
+    const loading = form.querySelector('.loading');
+    const errorMessage = form.querySelector(errorMessageSelector);
+    const sentMessage = form.querySelector(sentMessageSelector);
+
+    // FormSubmit's AJAX endpoint returns JSON with CORS headers.
+    // The form's own action stays the normal endpoint as a no-JS fallback.
+    const ajaxUrl = form.action.replace('://formsubmit.co/', '://formsubmit.co/ajax/');
+
+    form.addEventListener('submit', function(event) {
+      // Always stop the browser's own submit: otherwise it navigates away,
+      // aborts the fetch below and the error message is shown by mistake.
+      event.preventDefault();
+
+      if (!termsCheckbox.checked) {
+        alert("Please accept the terms and conditions to proceed.");
+        return;
       }
+
+      loading.style.display = 'block';
+      errorMessage.style.display = 'none';
+      sentMessage.style.display = 'none';
+      if (submitButton) submitButton.disabled = true;
+
+      fetch(ajaxUrl, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form),
+      })
+      .then(response => response.json().catch(() => ({})).then(data => ({ response, data })))
+      .then(({ response, data }) => {
+        if (!response.ok || String(data.success) !== 'true') {
+          throw new Error(data.message || ('HTTP ' + response.status));
+        }
+        loading.style.display = 'none';
+        sentMessage.style.display = 'block';
+        form.reset();
+      })
+      .catch(error => {
+        console.error('Form submission error:', error);
+        loading.style.display = 'none';
+        errorMessage.style.display = 'block';
+      })
+      .finally(() => {
+        if (submitButton) submitButton.disabled = false;
+      });
     });
   }
 
