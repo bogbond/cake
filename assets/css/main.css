@@ -635,6 +635,14 @@ h6 {
   border-color: var(--accent-color);
 }
 
+/* Etsy has no Bootstrap icon: a serif "E" in the same circle */
+.footer .social-links .etsy-mark {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1;
+}
+
 .footer .copyright {
   padding-top: 20px;
   border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
